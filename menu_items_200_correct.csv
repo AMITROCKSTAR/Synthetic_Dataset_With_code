@@ -1,0 +1,41 @@
+id,item,price,is_active,region
+1,Pizza,498.22,True,Italy
+2,Burger,165.57,True,USA
+3,Pasta,437.96,True,Italy
+4,Sandwich,441.61,True,UK
+5,Salad,278.07,True,Mediterranean
+6,Sushi,371.46,True,Japan
+7,Tacos,80.89,True,Mexico
+8,Fries,415.46,True,Belgium
+9,Steak,448.09,True,Argentina
+10,Soup,332.35,True,France
+11,Ice Cream,113.21,True,Italy
+12,Cake,116.53,True,France
+13,Coffee,364.98,True,Ethiopia
+14,Tea,245.89,True,China
+15,Smoothie,348.05,True,USA
+16,Dumplings,441.39,True,China
+17,Curry,336.13,True,India
+18,Paella,197.32,True,Spain
+19,Biryani,181.55,True,India
+20,Hotdog,181.52,True,Germany
+21,Falafel,272.4,True,Middle East
+22,Gnocchi,370.89,True,Italy
+23,Chowder,155.22,True,USA
+24,Pancakes,77.13,True,USA
+25,Waffles,55.86,True,Belgium
+26,Crepe,225.78,True,France
+27,Ramen,77.16,True,Japan
+28,Samosa,101.71,True,India
+29,Spring Roll,388.96,True,China
+30,Goulash,307.11,True,Hungary
+31,Kimchi,414.92,True,Korea
+32,Pho,172.16,True,Vietnam
+33,Pad Thai,222.59,True,Thailand
+34,Baklava,440.8,True,Turkey
+35,Bruschetta,185.66,True,Italy
+36,Lasagna,358.17,True,Italy
+37,Quesadilla,166.22,True,Mexico
+38,Enchilada,428.85,True,Mexico
+39,Moussaka,244.43,True,Greece
+40,Tiramisu,372.82,True,Italy
